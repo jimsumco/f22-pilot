@@ -2,8 +2,6 @@
 
 A simpler Android app for the Contixo F22 drone, in plain English. It replaces the video and startup parts of the original app. You still fly with the remote.
 
-**Status:** 1.0 passes its tests against a simulated F22. It has not yet been tested on a real phone with the real drone.
-
 ## Install
 
 Download `F22-Pilot.apk` from Releases and open it on your phone. It needs Android 10 or newer.
