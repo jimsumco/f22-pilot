@@ -1,0 +1,9 @@
+build/
+.gradle/
+.kotlin/
+vid/out_*
+*.apk
+# The signing key must never be uploaded
+*.p12
+*.jks
+*.keystore

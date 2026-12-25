@@ -1,0 +1,2 @@
+cd "$(dirname "$0")"; bash kc.sh test | grep -E "error|warning: unre"
+java --add-opens java.base/java.io=ALL-UNNAMED -Djava.awt.headless=true -Drobolectric.offline=true -Drobolectric.dependency.dir=$PWD/build/dep -Drobolectric.usePreinstrumentedJars=false -cp "build/m:build/mt:src/test/resources:build/t/rt/*:build/tl/*:build/t/sdk/*" org.junit.runner.JUnitCore com.pqjck.f22.VideoTest com.pqjck.f22.AppTest 2>&1 | grep -vE "Picked up|^\s+at (java|jdk|org.junit)" > /tmp/j
